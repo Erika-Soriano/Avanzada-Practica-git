@@ -1,0 +1,6 @@
+#	Los siguientes archivos seran ignorados en el repositorio
+Nuevo documento de texto.txt
+*.tmp
+*.css
+#	Las siguientes carpetas seran ignoradas en el repositorio
+/tmp
